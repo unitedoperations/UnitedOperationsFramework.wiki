@@ -3,7 +3,7 @@
 ### Open 3D editor, choose a map you want your mission to take place on and save it under temporary name.
 ![image](http://imgur.com/N2YMzb2.jpg)
 
-# Part 3. Setting 3den settings
+# Part 2. Setting 3den settings
 ### After you made the new mission, a few 3den specific setting need to be set for the mission to function properly in multiplayer.
 
 ### To set the settings, press this button.
@@ -30,3 +30,26 @@
 ### The force terrain grid option will make the terrain use a higher detail lod at long ranges.
 ![image](https://raw.githubusercontent.com/unitedoperations/UnitedOperationsFramework/Pictures/Collected/JipSettings.jpg)
 ### Now you have set the minimum required information for a mission to work.
+
+# Part 4. Enabling Modules
+### These are the modules. If you hover of the options you will receive a detailed description.
+![image](https://raw.githubusercontent.com/unitedoperations/UnitedOperationsFramework/Pictures/Collected/ModuleSettings.jpg)
+
+# Part 5. Gear
+### UOF uses a special gear system which is based on the Olsen Framework Gear System. This is different from Arsenal.
+### To enable the gear system tick the Enable Gear checkbox which will also enable additional settings.
+### Hovering over the options will give a detailed description of what they do.
+###
+### The GearScript.sqf is a special file which you need in your mission folder and will look like this.
+[GearScript.sqf](https://github.com/unitedoperations/UnitedOperationsFramework/blob/samplemission/CO32_FrameworkTestMission.WL_Rosche/GearScript.sqf)
+### This file functions exactly like the gear.sqf file of the Olsen Framework and is mainly there for the support of Olsen Gear Scripts
+### If you want to run the gear on a unit you have to open the units attributes. There you will see these options.
+![](https://github.com/unitedoperations/UnitedOperationsFramework/blob/Pictures/Collected/UnitOptions.jpg?raw=true)
+### In the Olsen Framework you would use 
+`[this, "BAF_AR","211"] call FNC_GearScript;`
+### in the init of the unit.
+### In the UOF you need to set the Gear Type and Groupname in the Gear Options. The Gear Type for the above code would be "BAF_AR" without quotes in the edit box for Gear Type. For the Groupname it would be "211" without quotes in the edit box of Groupname
+
+# Part 6. Endconditions
+### These are the general endcondition settings. These options all have description which you can read if you hover over them.
+![](https://raw.githubusercontent.com/unitedoperations/UnitedOperationsFramework/Pictures/Collected/EndConditionSettings.jpg)
