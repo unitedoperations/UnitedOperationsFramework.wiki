@@ -76,3 +76,5 @@ if (_eastCasualty >= 75) exitWith
 # Part 8. Briefing
 ### Should be self explanatory
 
+# Part 9. Other
+### There is alot more options and modules which are not explained in this guide. In general hovering over options gives you an explanation. Or if you need more information you can look at the Olsen Framework and look through the modules which are similar 9/10 they have the same functionality.
