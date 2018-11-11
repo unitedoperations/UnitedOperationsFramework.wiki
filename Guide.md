@@ -6,7 +6,8 @@
 # Part 2. Setting 3den settings
 ### After you made the new mission, a few 3den specific setting need to be set for the mission to function properly in multiplayer.
 
-### To set the settings, press this button.
+### To set the settings, press this button. 
+### The button has currently not been pushed into the modpack and the settings need to be changed manually.
 ![image](https://raw.githubusercontent.com/unitedoperations/UnitedOperationsFramework/Pictures/BasicSettingsHighlight.jpg)
 
 ### By pressing this button the following settings are set
