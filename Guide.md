@@ -53,3 +53,26 @@
 # Part 6. Endconditions
 ### These are the general endcondition settings. These options all have description which you can read if you hover over them.
 ![](https://raw.githubusercontent.com/unitedoperations/UnitedOperationsFramework/Pictures/Collected/EndConditionSettings.jpg)
+
+### This is a endcondition category. It is very similar to an Olsen Endcondition.
+```
+if (_eastCasualty >= 75) exitWith 
+{
+	"Chernorussian VICTORY<br />MSV have retreated due to casualties." call FNC_EndMission;
+};
+```
+![](https://github.com/unitedoperations/UnitedOperationsFramework/blob/Pictures/Collected/EndconditionsCategory.jpg)
+
+# Part 7. ACRE
+### These are the ACRE Main Settings. Hovering over Options will explain the settings
+![](https://github.com/unitedoperations/UnitedOperationsFramework/blob/Pictures/Collected/MainAcreSettings.jpg)
+### These are the side specific acre settings. Hovering over Options will explain the settings. The Radiotype is used to give radios to units
+![](https://github.com/unitedoperations/UnitedOperationsFramework/blob/Pictures/Collected/AcreConfiguration.jpg)
+
+### In the Acre Options of units you can give radios to units. These are the ones defined in the ACRE Main Settings.
+### The Channel and Ear are independent from this option. They will set the radios even when they are added via Arsenal or Gearscript.
+![](https://github.com/unitedoperations/UnitedOperationsFramework/blob/Pictures/Collected/UnitOptions.jpg?raw=true)
+
+# Part 8. Briefing
+### Should be self explanatory
+
