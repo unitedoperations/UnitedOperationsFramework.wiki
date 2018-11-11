@@ -54,4 +54,4 @@ To change an Olsen Function into a UOF function you only need to add `UO_FW_` in
 
 Example: `FNC_areaCount` to `UO_FW_FNC_areaCount`
 ___
-#***[[Making your first mission|Making your first mission]]***
+#***[[Making your first mission|Guide]]***
