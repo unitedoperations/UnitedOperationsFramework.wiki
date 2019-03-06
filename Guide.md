@@ -1,3 +1,6 @@
+# THIS GUIDE IS OUT OF DATE
+# PLEASE REFER TO THE UOFW DOCS
+
 # Part 1. Setting up mission using United Operations Framework
 
 ### Open 3D editor, choose a map you want your mission to take place on and save it under temporary name.
